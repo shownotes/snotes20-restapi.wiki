@@ -1,9 +1,9 @@
 # Database Model
 
-## Geplant
+## planned
 ![Geplant](http://i.imgur.com/l6epKow.png)
 
-## Aktuelle Unsetzung
+## Current state
 ![Aktueller Stand](http://file.fastreboot.de/snotes20_db.svg)
 
 ### ToDo
