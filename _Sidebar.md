@@ -1,6 +1,6 @@
 * [Data-Model](data-model)
   * [Remaing of episodes](renaming)
-  * [Document Content](Document-Content) (=> publications)
+  * [Document Content](Document-Content)
 * API
   * [Permissions](Permissions)
   * [API](API)
