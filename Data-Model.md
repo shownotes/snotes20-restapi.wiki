@@ -1,4 +1,6 @@
-![](http://i.imgur.com/l6epKow.png)
+![Geplant](http://i.imgur.com/l6epKow.png)
+
+![Aktueller Stand](http://file.fastreboot.de/snotes20_db.svg)
 
 ### ToDo
 * when did a user open/edit a document?
