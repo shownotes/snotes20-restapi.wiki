@@ -63,6 +63,13 @@
 * `/`
   * Supported: `GET`
 
+### `/api/statistics`
+* `/`
+  * Supported: `GET` `POST`
+* `/:podcast`
+  * Supported: `GET` `PUT` `DELETE`
+* `/:podcast/:episode`
+
 ### `/api/tags`
 * `/`
   * Supported: `GET`
