@@ -3,6 +3,9 @@
 ## Fronted definitions under
 https://github.com/shownotes/snotes20-angular-webapp/wiki/Statistics
 
+## API Definitions
+All definite definitions should go to https://github.com/shownotes/snotes20-restapi/wiki/API#apistatistics
+
 ## Interactive TimeLine-Plot for episodes and podcasts (@felipedsp)
 
 * Should be implemented in
