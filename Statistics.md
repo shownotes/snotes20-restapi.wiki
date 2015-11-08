@@ -1,6 +1,6 @@
 # Building statistics for shownot.es
 
-## Fronted specific stuff under
+## Fronted definitions under
 https://github.com/shownotes/snotes20-angular-webapp/wiki/Statistics
 
 ## Interactive TimeLine-Plot for episodes and podcasts (@felipedsp)
