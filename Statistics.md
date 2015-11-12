@@ -21,11 +21,50 @@ We need:
   * all episodes form a podcast (combined result)
   * over the whole corpora
 
-## Updating word frequency tables and tf-idf tables
+### Updating word frequency tables and tf-idf tables
 
 The application must not effect the running web application.
-Assuming that the most episodes are quit short we could calculate the word frequencies as thread after a publication was generated or updated. Therefore the last state_id must be used. By doing this we were able to use this data on the searching feature (wordcloud) immediately.
+Assuming that the most episodes are quit short we could calculate the word frequencies in threads after a publication was generated or updated. Therefore the last state_id must be used. By doing this we were able to use this data on the searching feature (wordcloud) immediately.
 The calculating of the whole corpus and the overall Podcast could be done by a cronjob once per day.
+
+### Required changes in the Django backend in general
+
+* Build a database model for word frequencies and tf-idfs
+* Implementation of word frequencies and tf-idfs as algorithms
+  * tf-idf as a task in manage.py
+    * external update mechanism should be discussed
+  * word-frequencies on create publication
+* Design a serielizers with Django-Rest for each feature in the frontend
+  * Definitions of needed data must be provided
+
+### Word frequency and tf-idf calculation in python
+
+* Implementation by using NLTK and SciPy Packages
+  * NLTK cloud be used to build the word frequency tables
+    * Deleting Stopwords and is included
+  * SciPy could be used for TF-IDF 
+    * TfidfVectorizer is faster than the NLTK version of TF-IDF
+
+### Database
+
+#### Wordfrequencies
+
+* A table for each publication
+* A combined table for each podcasts
+* A combined table over all shownotes from all publications as corpus
+  * needed by TF-IDF
+
+* Colums 
+  * word
+  * absolute frequency
+  * relative frequency to all shownotes in publication
+  * rank?
+
+#### TF-IDF
+
+* 
+
+-----
 
 ## Interactive TimeLine-Plot for publications and podcasts (@felipedsp)
 
