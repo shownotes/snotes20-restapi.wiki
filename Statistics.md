@@ -27,17 +27,27 @@ The application must not effect the running web application.
 Assuming that the most episodes are quit short we could calculate the word frequencies as thread after a publication was generated or updated. Therefore the last state_id must be used. By doing this we were able to use this data on the searching feature (wordcloud) immediately.
 The calculating of the whole corpus and the overall Podcast could be done by a cronjob once per day.
 
-## Interactive TimeLine-Plot for episodes and podcasts (@felipedsp)
+## Interactive TimeLine-Plot for publications and podcasts (@felipedsp)
 
-* Should be implemented in
-  1. https://shownot.es/archive/
-  1. https://shownot.es/lk/
+Generate a Timeline on the top of the page, which enables the user to manually select a time periode.
+This could be used by a user to search for specific publication by time
+
+* Selecting a time range in the overall overview will show a list of podcasts which has publications in that time periode.
+* Selecting a time range while in the overview of a specific podcast the list of episode will be update in the same manner as above.
+* The selected time range in the overall overview should persist, if the user clicked on a podcast to visit the detail publication list.
+
+
+### Backend API Ressources
 
 ### Possible problems
 
 * All episodes have a created_date but not a date
-  * Date is the date where the episode was live (discovered by hoersuppe API)
-  * Maybe we should use episodes numbers not dates as X on the graph
+  * Date is the date where the episode was live (discovered by hoersuppe API)7
+  * create_date is the date, when the episode was manually created by a user
+  * Maybe we should use the amount of publications in a month as X on the graph
+
+### Data needed
+
 
 ## Similarity of Podcasts and Episodes (@bratwurscht)
 
