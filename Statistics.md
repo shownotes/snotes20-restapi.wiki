@@ -99,3 +99,9 @@ This could be used by a user to search for specific publication by time
 
 * Should be implemented in
   1. https://shownot.es/archive/search/?q=foo 
+
+### REST Ressource
+* /statistic/worldcloud?top=50
+* top = n most frequent words from top
+
+Returns JSON as described in https://github.com/shownotes/snotes20-angular-webapp/wiki/Statistics#required-json-for-graph-2
